@@ -122,7 +122,7 @@ export async function dinner(kit) {
 }
 
 /* ---- evenings: at most one of these a night, the ones that can't wait first ---- */
-const AWAY = ['07-28', '08-02', '08-03', '08-04', '12-09', '12-10', '03-28'];
+const AWAY = ['07-28', '08-02', '08-03', '08-04', '08-05', '12-09', '12-10', '01-25', '01-26', '01-27', '03-14', '03-15', '03-28'];
 const nextBirthday = (who, d) => { const k = birthdayOf(who); for (let n = 0; n < 22; n++) if (C.dateOf(d + n).key === k) return n; return -1; };
 async function present(kit, d) {
   const r = duo(), known = r.wish && d - r.wish.d < 40 ? r.wish.what : '';

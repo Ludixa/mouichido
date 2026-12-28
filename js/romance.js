@@ -6,7 +6,7 @@ import { sex } from './ui.js';
 /** The school year these students were in when the player was in first year. Everyone moves up together, so whoever was in the player's year still is in second and third year, and nobody else ever will be. Anyone not listed here (family, teachers, older students, everyone in shops and streets) can never be a romance. */
 const YEAR = { a: 1, b: 1, nana: 1, rio: 1, shun: 1, tsubasa: 1, kanon: 1, tsumugi: 1, daichi: 1, hibiki: 1, sena: 1, minato: 1,
   mizuki: 1, chinatsu: 1, koharu: 1, akane: 1, kasumi: 1, natsume: 1, honoka: 1, tomoe: 1, yuzuki: 1, marina: 1, kosuke: 1, tetsuya: 1, seiji: 1, ryuji: 1, subaru: 1, kenji: 1, toma: 1, eita: 1, asahi: 1, umito: 1 };
-const NEVER = ['me', 'host', 'other', 'sib', 'older', 'older2', 'young', 'young2', 'gma', 'gpa', 'gmb', 'gpb', 'teacher', 'hist', 'cook', 'nihongo', 'okada', 'senior', 'senpai', 'captain', 'club1', 'club2', 'club3', 'club4', 'mgr', 'mgr2', 'mgr3', 'mgr4', 'mgr5', 'coach', 'kohai', 'newkid', 'pup'];
+const NEVER = ['me', 'host', 'other', 'sib', 'older', 'older2', 'young', 'young2', 'gma', 'gpa', 'gmb', 'gpb', 'teacher', 'hist', 'cook', 'nihongo', 'okada', 'senior', 'senpai', 'captain', 'club1', 'club2', 'club3', 'club4', 'mgr', 'mgr2', 'mgr3', 'mgr4', 'mgr5', 'coach', 'kohai', 'newkid', 'rival', 'pup'];
 export const myYear = () => M.S.school.year || 1;
 export const sameYear = who => Object.hasOwn(YEAR, who) && !NEVER.includes(who) && YEAR[who] === myYear();
 /** True if the player could like this person: same year, romance switched on, and someone the player likes ("not sure yet" leaves it open). */
