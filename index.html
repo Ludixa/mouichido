@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mouichido: Two weeks in Japan</title>
+<meta name="description" content="A voiced pixel art game for learning Japanese by listening and speaking. Play the first two weeks as an exchange student in Tokyo, free in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mouichido (もう一度): Two weeks in Japan">
+<meta property="og:description" content="A voiced pixel art game for learning Japanese by listening and speaking. Play the first two weeks as an exchange student in Tokyo, free in your browser.">
+<meta property="og:url" content="https://ludixa.github.io/mouichido/">
+<meta property="og:image" content="https://ludixa.github.io/mouichido/preview/title.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <section id="stage" aria-label="Preview">
+    <canvas id="scene" role="img" aria-label="Your character outside the school gate"></canvas>
+    <header><h1 id="gamename">Mouichido</h1></header>
+    <figure id="photo"><canvas id="face" width="30" height="32" aria-hidden="true"></canvas></figure>
+    <div id="stagebar">
+      <button id="turnl" aria-label="Turn left">◀</button><button id="walk" aria-pressed="false">Walk</button><button id="turnr" aria-label="Turn right">▶</button>
+      <button id="season">Winter</button>
+    </div>
+  </section>
+  <main>
+    <nav id="tabs" aria-label="Steps"></nav>
+    <div id="step"><p>Unpacking your suitcase… <span id="load">0%</span></p></div>
+    <footer id="foot"></footer>
+  </main>
+</div>
+<div id="title" hidden></div>
+<div id="game" hidden>
+  <canvas id="world" tabindex="0" aria-label="The game world. Move with the arrow keys, or tap where you want to go."></canvas>
+  <div id="hud"><div id="where2"><b id="dayname"></b><span id="place"></span></div><div class="row"><button id="tell" hidden>Feedback</button><button id="mute" aria-pressed="false">♪</button><button id="note">Notebook</button></div></div>
+  <div id="goal" hidden><p id="goaltext"></p><button id="skip">Take me there</button></div>
+  <section id="talk" aria-label="Conversation" hidden></section>
+  <div id="card" role="dialog" hidden></div>
+  <div id="book" role="dialog" aria-label="Notebook" hidden></div>
+  <div id="who" role="dialog" aria-label="Profile" hidden></div>
+</div>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="js/creator.js"></script>
+</body>
+</html>

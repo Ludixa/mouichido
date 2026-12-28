@@ -1,0 +1,11 @@
+[
+ {
+  "piece": "Which level each kanji belongs to, used as a check on this game’s own lists",
+  "licence": "CC BY",
+  "authors": "Jonathan Waller",
+  "source": [
+   "https://www.tanos.co.uk/jlpt/"
+  ],
+  "notes": "The lists were changed for this game: moved between levels, and split into three steps."
+ }
+]
