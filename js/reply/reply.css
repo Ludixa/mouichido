@@ -1,0 +1,35 @@
+.reply-box{display:grid;gap:8px;margin-bottom:10px}
+.reply-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.reply-text{font-size:18px!important}
+.reply-text:read-only{background:var(--wash)}
+.reply-mic{display:flex;align-items:center;justify-content:center;gap:12px;min-height:56px;font-size:18px}
+.reply-mic.on,.reply-mic.on:hover{background:var(--pink);border-color:var(--red)}
+.reply-meter{--level:0;width:16px;height:16px;border-radius:50%;background:var(--red);box-shadow:0 0 0 calc(var(--level)*12px) #d3344e55}
+.reply-check{min-height:28px;display:grid;gap:6px;justify-items:start}
+.reply-check p{margin:0}
+.reply-lead{color:var(--soft);font-size:15px}
+.reply-line,.reply-pick{display:grid;gap:0;text-align:left}
+.reply-line{border-left:4px solid var(--red);padding:2px 0 2px 12px}
+.reply-pick{width:100%;padding:8px 12px}
+.reply-ja{font-size:19px;font-weight:700}
+.reply-en{font-size:15px;font-weight:500}
+.reply-kana{font-size:18px}
+.reply-small{min-height:36px;padding:2px 12px;font-size:15px}
+.reply-ideas{margin:0;padding-left:20px}
+.reply-privacy{margin:0;font-size:14px}
+@media (prefers-reduced-motion:no-preference){.reply-meter{transition:box-shadow .08s}}
+.reply-types{display:flex;flex-wrap:wrap;gap:6px}
+.reply-small[aria-pressed=true]{background:var(--navy);color:#fff}
+.reply-fix{justify-self:start}
+.reply-fix[aria-pressed=true]{background:#fff;color:var(--ink)}
+.reply-yours{display:grid;gap:2px}
+.reply-word{border:0;border-bottom:2px dotted var(--red);border-radius:0;background:none;padding:0;min-height:0;font:inherit;color:inherit}
+.reply-pop{border:3px solid var(--navy);border-radius:12px;background:var(--paper);color:var(--ink);padding:18px 20px;width:min(420px,calc(100vw - 24px));max-height:calc(100vh - 24px);overflow:auto}
+.reply-pop::backdrop{background:#23264a88}
+.reply-pop h3{margin:0 0 8px;font-size:20px}
+.reply-pop ul{list-style:none;margin:0 0 10px;padding:0;font-size:22px}
+.reply-pop s{color:var(--soft)}
+.reply-pop b{color:var(--red)}
+.reply-strip{display:flex;flex-wrap:wrap;gap:6px;padding:6px;background:var(--wash);border:2px solid var(--line);border-radius:8px}
+.reply-choice{min-height:40px;padding:2px 12px;font-size:17px}
+.reply-choice small{font-size:12px;margin-right:6px;font-weight:500;opacity:.75}

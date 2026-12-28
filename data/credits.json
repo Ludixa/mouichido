@@ -1,0 +1,968 @@
+[
+ {
+  "piece": "body/bodies/teen",
+  "licence": "OGA-BY 3.0",
+  "authors": "bluecarrot16,Evert,TheraHedwig,Benjamin K. Smith (BenCreating),MuffinElZangano,Durrani,Pierre Vigier (pvigier),Eliza Wyatt (ElizaWy),Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike)",
+  "source": [
+   "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+   "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+   "https://opengameart.org/content/lpc-ladies",
+   "https://opengameart.org/content/lpc-teen-unisex-base-clothes",
+   "https://opengameart.org/content/lpc-jump-expanded",
+   "https://opengameart.org/content/lpc-revised-character-basics",
+   "https://opengameart.org/content/lpc-be-seated",
+   "https://gitlab.com/vagabondgame/lpc-characters",
+   "https://opengameart.org/content/lpc-male-jumping-animation-by-durrani",
+   "https://opengameart.org/content/lpc-jump-expanded"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "eyes/eyebrows/thick/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "eyes/eyebrows/thin/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "facial/earrings/stud/female",
+  "licence": "CC0",
+  "authors": "bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-jewelry"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "facial/glasses/glasses/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Head%20Accessories",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "facial/glasses/halfmoon/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Head%20Accessories",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "feet/shoes/basic/thin",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Joe White,Johannes Sjölund (wulax)",
+  "source": [
+   "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+   "http://opengameart.org/content/lpc-clothing-updates",
+   "https://opengameart.org/content/lpc-expanded-socks-shoes"
+  ],
+  "notes": "original by wulax, edited for female base by Joe White, edited for v3 base by bluecarrot16, Jump/Sit/Emote/Run/Revised Combat by JaidynReiman"
+ },
+ {
+  "piece": "feet/shoes/revised/thin",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,JaidynReiman",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-socks-shoes"
+  ],
+  "notes": "original by ElizaWy, remaining frames by JaidynReiman"
+ },
+ {
+  "piece": "feet/socks/ankle/thin",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,JaidynReiman",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-socks-shoes"
+  ],
+  "notes": "original by ElizaWy, remaining frames by JaidynReiman"
+ },
+ {
+  "piece": "feet/socks/high/thin",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,JaidynReiman",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-socks-shoes"
+  ],
+  "notes": "original by ElizaWy, remaining frames by JaidynReiman"
+ },
+ {
+  "piece": "hair/afro/adult",
+  "licence": "CC0",
+  "authors": "bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/bangs_bun/adult",
+  "licence": "CC0",
+  "authors": "ElizaWy,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair",
+   "https://github.com/ElizaWy/LPC/blob/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": "Original by bluecarrot16, animated by ElizaWy."
+ },
+ {
+  "piece": "hair/bob/adult",
+  "licence": "CC0",
+  "authors": "ElizaWy,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair",
+   "https://github.com/ElizaWy/LPC/blob/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": "Original by bluecarrot16. Edited and animated by ElizaWy."
+ },
+ {
+  "piece": "hair/bob_side_part/adult",
+  "licence": "CC0",
+  "authors": "thecilekli,bluecarrot16,ElizaWy",
+  "source": [
+   "https://opengameart.org/content/lpc-pink-short-hair",
+   "https://opengameart.org/content/lpc-hair",
+   "https://github.com/ElizaWy/LPC/blob/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": "Original by Thecilekli. Touchups by BlueCarrot16. Edited and animated by ElizaWy."
+ },
+ {
+  "piece": "hair/braid/adult/bg",
+  "licence": "OGA-BY 3.0",
+  "authors": "Nila122,ElizaWy",
+  "source": [
+   "https://opengameart.org/content/3-hairs-for-lpc",
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/braid/adult/fg",
+  "licence": "OGA-BY 3.0",
+  "authors": "Nila122,ElizaWy",
+  "source": [
+   "https://opengameart.org/content/3-hairs-for-lpc",
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/buzzcut/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy",
+  "source": [
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/cornrows/adult",
+  "licence": "CC0",
+  "authors": "ElizaWy,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair",
+   "https://github.com/ElizaWy/LPC/blob/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": "Original by bluecarrot16, animated by ElizaWy."
+ },
+ {
+  "piece": "hair/cowlick/adult",
+  "licence": "CC0",
+  "authors": "ElizaWy,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair",
+   "https://github.com/ElizaWy/LPC/blob/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": "Original by bluecarrot16, animated by ElizaWy."
+ },
+ {
+  "piece": "hair/curls_large/adult/bg",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/curls_large/adult/fg",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/curls_large_xlong/adult/bg",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/curls_large_xlong/adult/fg",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/curly_long/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy",
+  "source": [
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/curly_short/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy",
+  "source": [
+   "https://opengameart.org/content/lpc-hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/curly_short2/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/dreadlocks_long/adult",
+  "licence": "CC0",
+  "authors": "bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/dreadlocks_short/adult",
+  "licence": "CC0",
+  "authors": "ElizaWy,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair",
+   "https://github.com/ElizaWy/LPC/blob/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": "Original by bluecarrot16. Animated by ElizaWy."
+ },
+ {
+  "piece": "hair/flat_top_fade/adult",
+  "licence": "CC0",
+  "authors": "ElizaWy,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair",
+   "https://github.com/ElizaWy/LPC/blob/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": "Original by bluecarrot16, animated by ElizaWy."
+ },
+ {
+  "piece": "hair/half_up/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy",
+  "source": [
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/halfmessy/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "Nila122,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/more-lpc-clothes-and-hair",
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/high_ponytail/adult/bg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,ElizaWy,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/high_ponytail/adult/fg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,ElizaWy,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/idol/adult",
+  "licence": "CC0",
+  "authors": "thecilekli,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-korean-idol-hairstyle-male-with-12-colors",
+   "https://opengameart.org/content/lpc-hair",
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": "Original CC0 by Thecilekli. Edited by bluecarrot16 and ElizaWy. Animated by ElizaWy."
+ },
+ {
+  "piece": "hair/jewfro/adult",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles",
+   "https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/lob/adult",
+  "licence": "CC0",
+  "authors": "bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/long_center_part/adult/bg",
+  "licence": "CC0",
+  "authors": "thecilekli,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-long-straight-hair-with-12-colors",
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/long_center_part/adult/fg",
+  "licence": "CC0",
+  "authors": "thecilekli,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-long-straight-hair-with-12-colors",
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/long_straight/adult",
+  "licence": "CC0",
+  "authors": "JaidynReiman,thecilekli,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-long-straight-hair-with-12-colors",
+   "https://opengameart.org/content/lpc-hair",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/long_tied/adult/bg",
+  "licence": "CC0",
+  "authors": "JaidynReiman,thecilekli,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-long-tied-hair-with-12-colors",
+   "https://opengameart.org/content/lpc-hair",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/long_tied/adult/fg",
+  "licence": "CC0",
+  "authors": "JaidynReiman,thecilekli,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-long-tied-hair-with-12-colors",
+   "https://opengameart.org/content/lpc-hair",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/natural/adult",
+  "licence": "CC0",
+  "authors": "ElizaWy,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair",
+   "https://github.com/ElizaWy/LPC/blob/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": "Original by bluecarrot16, animations by ElizaWy."
+ },
+ {
+  "piece": "hair/page/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "Page,Johannes Sjölund (wulax)",
+  "source": [
+   "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/page2/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,ElizaWy,Johannes Sjölund (wulax)",
+  "source": [
+   "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": "Original by Johannes Sjölund (wulax). Edited, animated, and recolored by ElizaWy."
+ },
+ {
+  "piece": "hair/parted3/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Hair",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/parted_side_bangs/adult",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles",
+   "https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/parted_side_bangs2/adult",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles",
+   "https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/plain/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Manuel Riecke (MrBeast),Joe White",
+  "source": [
+   "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+   "https://opengameart.org/content/ponytail-and-plain-hairstyles",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/ponytail2/adult/bg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Manuel Riecke (MrBeast),Joe White",
+  "source": [
+   "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+   "https://opengameart.org/content/ponytail-and-plain-hairstyles",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/ponytail2/adult/fg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Manuel Riecke (MrBeast),Joe White",
+  "source": [
+   "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+   "https://opengameart.org/content/ponytail-and-plain-hairstyles",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/princess/adult/bg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Lanea Zimmerman (Sharm)",
+  "source": [
+   "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/princess/adult/fg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Lanea Zimmerman (Sharm)",
+  "source": [
+   "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/relm_ponytail/adult/bg",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-relm-hair-xlong-ponytail",
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/relm_ponytail/adult/fg",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-relm-hair-xlong-ponytail",
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/relm_ponytail/adult/mg",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-relm-hair-xlong-ponytail",
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/relm_short/adult",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-relm-hair-xlong-ponytail"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/relm_xlong/adult/bg",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/relm_xlong/adult/fg",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/sara/adult/bg",
+  "licence": "OGA-BY 3.0",
+  "authors": "Stephen Challener (Redshrike),William.Thompsonj,Mandi Paugh,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-sara",
+   "https://opengameart.org/content/lpc-hair",
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/sara/adult/fg",
+  "licence": "OGA-BY 3.0",
+  "authors": "Stephen Challener (Redshrike),William.Thompsonj,Mandi Paugh,bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-sara",
+   "https://opengameart.org/content/lpc-hair",
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/shoulderl/adult/bg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Lanea Zimmerman (Sharm),Manuel Riecke (MrBeast)",
+  "source": [
+   "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+   "https://github.com/jrconway3/Universal-LPC-spritesheet/commit/c32ce8a7edd9fc7fe7daa62a39cf64e5946020a2",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/shoulderl/adult/fg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Lanea Zimmerman (Sharm),Manuel Riecke (MrBeast)",
+  "source": [
+   "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+   "https://github.com/jrconway3/Universal-LPC-spritesheet/commit/c32ce8a7edd9fc7fe7daa62a39cf64e5946020a2",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/shoulderr/adult/bg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Lanea Zimmerman (Sharm),Manuel Riecke (MrBeast)",
+  "source": [
+   "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+   "https://github.com/jrconway3/Universal-LPC-spritesheet/commit/c32ce8a7edd9fc7fe7daa62a39cf64e5946020a2",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/shoulderr/adult/fg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Lanea Zimmerman (Sharm),Manuel Riecke (MrBeast)",
+  "source": [
+   "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+   "https://github.com/jrconway3/Universal-LPC-spritesheet/commit/c32ce8a7edd9fc7fe7daa62a39cf64e5946020a2",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/single/adult/bg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Nila122",
+  "source": [
+   "https://opengameart.org/content/3-hairs-for-lpc",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/single/adult/fg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Nila122",
+  "source": [
+   "https://opengameart.org/content/3-hairs-for-lpc",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/swoop_side/adult",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-1-hairstyle-2-hair-extensions-3-previously-unofficially-released-hairstyles",
+   "https://github.com/jrconway3/Universal-LPC-spritesheet/commit/46ddcf05a0e43e7aa6ffd47d350eef0eb529ac24"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/twists_fade/adult",
+  "licence": "CC0",
+  "authors": "bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/twists_straight/adult",
+  "licence": "CC0",
+  "authors": "bluecarrot16",
+  "source": [
+   "https://opengameart.org/content/lpc-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/wavy/adult/bg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Nila122",
+  "source": [
+   "https://opengameart.org/content/3-hairs-for-lpc",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/wavy/adult/fg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Nila122",
+  "source": [
+   "https://opengameart.org/content/3-hairs-for-lpc",
+   "https://opengameart.org/content/lpc-expanded-hair"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "hair/xlong/adult/bg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Nila122",
+  "source": [
+   "https://opengameart.org/content/lpc-clothes-and-hair",
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": "Original by Nila122; cleaned up, resplit into separate layers, and added jump/run/sit/revised combat by JaidynReiman"
+ },
+ {
+  "piece": "hair/xlong/adult/fg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Nila122",
+  "source": [
+   "https://opengameart.org/content/lpc-clothes-and-hair",
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": "Original by Nila122; cleaned up, resplit into separate layers, and added jump/run/sit/revised combat by JaidynReiman"
+ },
+ {
+  "piece": "hair/xlong_wavy/adult/bg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Nila122",
+  "source": [
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": "Custom by JaidynReiman; inspiration for spellcast frames from Nila122's XLong"
+ },
+ {
+  "piece": "hair/xlong_wavy/adult/fg",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,Nila122",
+  "source": [
+   "https://opengameart.org/content/lpc-expanded-xlong-hair"
+  ],
+  "notes": "Custom by JaidynReiman; inspiration for spellcast frames from Nila122's XLong"
+ },
+ {
+  "piece": "hat/headband/thick/adult",
+  "licence": "OGA-BY 3.0+",
+  "authors": "JaidynReiman",
+  "source": [
+   "https://opengameart.org/content/lpc-relm-hair-xlong-ponytail",
+   "https://opengameart.org/content/lpc-expanded-hats-facial-helmets"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "head/faces/female/closed",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,ElizaWy,Stephen Challener (Redshrike)",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Head",
+   "https://opengameart.org/content/ulpc-expanded-expressions"
+  ],
+  "notes": "Original by Redshrike, Expressions by ElizaWy, mapped to all frames by JaidynReiman"
+ },
+ {
+  "piece": "head/faces/female/happy",
+  "licence": "OGA-BY 3.0",
+  "authors": "JaidynReiman,ElizaWy,Stephen Challener (Redshrike)",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Head",
+   "https://opengameart.org/content/ulpc-expanded-expressions"
+  ],
+  "notes": "Original by Redshrike, Expressions by ElizaWy, mapped to all frames by JaidynReiman"
+ },
+ {
+  "piece": "head/heads/human/female_small",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,Stephen Challener (Redshrike)",
+  "source": [],
+  "notes": "original head by Redshrike, reduced size head by ElizaWy"
+ },
+ {
+  "piece": "head/heads/human/male_small",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,Stephen Challener (Redshrike)",
+  "source": [],
+  "notes": "original head by Redshrike, reduced size head by ElizaWy"
+ },
+ {
+  "piece": "legs/hose/thin",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,JaidynReiman,Johannes Sjölund (wulax),Stephen Challener (Redshrike)",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-pants"
+  ],
+  "notes": "Original bases by Redshrike, thrust/shoot bases by Wulax, original by ElizaWy, remaining frames by JaidynReiman"
+ },
+ {
+  "piece": "legs/pants/thin",
+  "licence": "OGA-BY 3.0",
+  "authors": "bluecarrot16,JaidynReiman,ElizaWy,Joe White,Matthew Krohn (makrohn),Johannes Sjölund (wulax),Stephen Challener (Redshrike)",
+  "source": [
+   "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+   "https://opengameart.org/content/lpc-medieval-fantasy-character-sprites",
+   "http://opengameart.org/content/lpc-clothing-updates",
+   "https://opengameart.org/content/lpc-expanded-pants"
+  ],
+  "notes": "original male pants by wulax, edited for female by Joe White, recolors and edits to v3 base by bluecarrot16, teen legs by ElizaWy derived from base, climb/jump/run/sit/emotes/revised combat by JaidynReiman based on ElizaWy's LPC Revised"
+ },
+ {
+  "piece": "legs/shorts/shorts/thin",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,JaidynReiman,Johannes Sjölund (wulax),Stephen Challener (Redshrike)",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-pants"
+  ],
+  "notes": "Original bases by Redshrike, thrust/shoot bases by Wulax, original shorts by ElizaWy, climb/jump/run/sit/emotes/revised combat by JaidynReiman"
+ },
+ {
+  "piece": "legs/skirts/straight/thin",
+  "licence": "OGA-BY 3.0",
+  "authors": "bluecarrot16,ElizaWy",
+  "source": [
+   "http://opengameart.org/content/lpc-clothing-updates"
+  ],
+  "notes": "original skirt by ElizaWy, extended to all animation frames and edited for v3 bases by bluecarrot16"
+ },
+ {
+  "piece": "neck/tie/bowtie2/adult",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy",
+  "source": [
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing/Feminine%2C%20Thin/Accessories",
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing/Masculine%2C%20Thin/Accessories/Neckwear%2001%20-%20Bowtie",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more"
+  ],
+  "notes": ""
+ },
+ {
+  "piece": "torso/clothes/longsleeve/longsleeve2/teen",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)",
+  "source": [
+   "https://opengameart.org/content/lpc-revised-character-basics",
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-simple-shirts"
+  ],
+  "notes": "original by ElizaWy; spellcast/thrust/shoot/hurt/male adapted from original by JaidynReiman"
+ },
+ {
+  "piece": "torso/clothes/longsleeve/longsleeve2_buttoned/teen",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)",
+  "source": [
+   "http://opengameart.org/content/lpc-revised-character-basics",
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-simple-shirts"
+  ],
+  "notes": "original by ElizaWy; spellcast/thrust/shoot/hurt/male adapted from original by JaidynReiman"
+ },
+ {
+  "piece": "torso/clothes/longsleeve/longsleeve2_cardigan/teen",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)",
+  "source": [
+   "http://opengameart.org/content/lpc-revised-character-basics",
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-simple-shirts"
+  ],
+  "notes": "original by ElizaWy; spellcast/thrust/shoot/hurt/male adapted from original by JaidynReiman"
+ },
+ {
+  "piece": "torso/clothes/longsleeve/longsleeve2_polo/teen",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)",
+  "source": [
+   "http://opengameart.org/content/lpc-revised-character-basics",
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-simple-shirts"
+  ],
+  "notes": "original by ElizaWy; spellcast/thrust/shoot/hurt/male adapted from original by JaidynReiman"
+ },
+ {
+  "piece": "torso/clothes/longsleeve/longsleeve2_vneck/teen",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)",
+  "source": [
+   "http://opengameart.org/content/lpc-revised-character-basics",
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-simple-shirts"
+  ],
+  "notes": "original by ElizaWy; spellcast/thrust/shoot/hurt/male adapted from original by JaidynReiman"
+ },
+ {
+  "piece": "torso/clothes/shortsleeve/shortsleeve/teen",
+  "licence": "OGA-BY 3.0",
+  "authors": "Nyom,bluecarrot16,ElizaWy,JaidynReiman,Stephen Challener (Redshrike)",
+  "source": [
+   "https://opengameart.org/content/liberated-pixel-cup-lpc-base-assets-sprites-map-tiles",
+   "https://opengameart.org/content/lpc-7-womens-shirts",
+   "http://opengameart.org/content/lpc-revised-character-basics",
+   "http://opengameart.org/content/lpc-clothing-updates",
+   "https://opengameart.org/content/lpc-teen-androgynous-short-sleeve-shirt",
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-simple-shirts"
+  ],
+  "notes": "original by ElizaWy walkcycle only; extended to all animations by adapting from longsleeve, edited to v3 bases by bluecarrot16; teen version by Nyom; cleanup and climb/jump/run/sit/emote/revised combat adapted from LPC Revised by JaidynReiman"
+ },
+ {
+  "piece": "torso/clothes/shortsleeve/shortsleeve_polo/teen",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)",
+  "source": [
+   "http://opengameart.org/content/lpc-revised-character-basics",
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-simple-shirts"
+  ],
+  "notes": "original by ElizaWy; spellcast/thrust/shoot/hurt/male adapted from original by JaidynReiman"
+ },
+ {
+  "piece": "torso/clothes/sleeveless/sleeveless2_vneck/teen",
+  "licence": "OGA-BY 3.0",
+  "authors": "ElizaWy,JaidynReiman,Stephen Challener (Redshrike),Johannes Sjölund (wulax)",
+  "source": [
+   "http://opengameart.org/content/lpc-revised-character-basics",
+   "https://github.com/ElizaWy/LPC/tree/main/Characters/Clothing",
+   "https://opengameart.org/content/lpc-expanded-sit-run-jump-more",
+   "https://opengameart.org/content/lpc-expanded-simple-shirts"
+  ],
+  "notes": "original by ElizaWy; sleeveless adapted from original by JaidynReiman"
+ }
+]
