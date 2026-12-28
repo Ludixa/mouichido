@@ -77,7 +77,7 @@ const short = g => g === 'girl' ? 'f' : 'm';
 export function sex(who) {
   const s = S, me = short(s.look.gender); if (CREW.includes(who)) return crewSex(s, who);
   switch (who) {
-    case 'me': case 'a': return me;
+    case 'me': case 'a': case 'rival': return me;
     case 'b': case 'letter': return s.school.mix === 'coed' ? (me === 'f' ? 'm' : 'f') : me;
     case 'pup': return s.school.mix === 'girls' ? 'f' : s.school.mix === 'boys' ? 'm' : (s.story.day + s.story.step) % 2 ? 'f' : 'm';
     case 'newkid': return s.school.mix === 'girls' ? 'f' : s.school.mix === 'boys' ? 'm' : seed(s.school.name + 'newkid') % 2 ? 'f' : 'm';   // the exchange student who comes in second year

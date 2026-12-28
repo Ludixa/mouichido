@@ -57,11 +57,11 @@ export function dayOff(d) {
 /* ---- seasons and weather ---- */
 const WET = [0, .1, .15, .22, .25, .25, .55, .3, .15, .35, .28, .2, .12], DRY = ['04-22', '04-25', '05-02', '05-04', '05-05', '05-25', '05-30', '06-18', '07-25', '07-21', '07-28', '07-29', '08-02', '08-03', '08-04', '08-05', '08-08', '08-10', '08-14', '08-22', '08-29', '08-30', '09-19', '09-20', '09-25', '10-24', '11-06', '11-15', '12-09', '12-10', '12-11', '12-12', '12-24', '01-01', '01-03', '01-04', '01-06', '01-22', '03-09', '03-27', '03-28'], FIXED = { '06-10': true };
 /** Fine days in the later years, because something happens outside. */
-const FINE = [0, [], ['04-04', '04-08', '05-03', '05-29', '07-10', '07-31', '08-12', '08-31', '09-18', '09-19', '10-23', '01-21', '03-08', '03-18'], ['04-10', '05-27', '07-08', '07-22', '08-05', '08-26', '09-16', '09-17', '10-21', '03-09', '03-11', '03-24', '03-25']], SNOW = ['01-25', '02-09', '01-23'];
+const FINE = [0, [], ['04-04', '04-08', '05-03', '05-29', '07-10', '07-31', '08-12', '08-31', '09-18', '09-19', '08-04', '08-05', '08-06', '10-23', '01-01', '01-21', '03-08', '03-18'], ['04-10', '05-27', '07-08', '07-22', '08-05', '08-26', '09-16', '09-17', '10-21', '01-06', '03-09', '03-11', '03-14', '03-15', '03-16', '03-24', '03-25']], SNOW = [['01-25'], ['01-25', '01-26', '01-27', '01-28', '02-09'], ['01-23']];
 /** The same number every time for the same day, so the weather doesn't change when a day is played again. */
 const chance = (d, salt) => { const x = Math.sin((stamp(d) / DAY + salt) * 12.9898) * 43758.5453; return x - Math.floor(x); };
 /** { season: 'spring' | 'summer' | 'autumn' | 'winter', rain, snow, uniform: 'summer' | 'winter', blossom, hot, cold }. The first two weeks set their own weather. */
 export function climate(d) {
-  const { m, key } = dateOf(d), k = order(key), y = schoolYear(d), snow = key === SNOW[y - 1], rain = d > 14 && !(y === 1 ? DRY : FINE[y]).includes(key) && !snow && (FIXED[key] ?? chance(d, 7) < WET[m]);
+  const { m, key } = dateOf(d), k = order(key), y = schoolYear(d), snow = SNOW[y - 1].includes(key), rain = d > 14 && !(y === 1 ? DRY : FINE[y]).includes(key) && !snow && (FIXED[key] ?? chance(d, 7) < WET[m]);
   return { season: m < 3 || m === 12 ? 'winter' : m < 6 ? 'spring' : m < 9 ? 'summer' : 'autumn', rain, snow, uniform: k >= order('06-02') && k < order('10-01') ? 'summer' : 'winter', blossom: k <= order('04-12') || k >= order('03-25'), hot: m > 6 && m < 9 || key.startsWith('06-2') || key.startsWith('09-0'), cold: m < 3 || m === 12 };
 }

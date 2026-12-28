@@ -3,6 +3,7 @@
 import * as M from './state.js';
 import { STORY, VOICES, VOICE_NAMES, CAST } from './story.js';
 import { JOBS } from './content.js';
+import { VOICE_STEPS } from './config.js';
 import { h, sex, NAMES, clip, toast } from './ui.js';
 import { say, sayWord, voiceOf, voicesFor, wordVoices } from './audio.js';
 
@@ -28,7 +29,7 @@ export function people(all) {
   if (!all) return out;
   add('School', 'okada', short('okada'), 'Teaches Japanese language and literature'); add('School', 'hist', short('hist'), 'Teaches history'); add('School', 'cook', short('cook'), 'Teaches cooking'); add('School', 'librarian', 'Librarian', 'In the school library');
   add('School', 'senpai', 'Your senpai', 'The second-years at the clubs'); add('School', 'captain', 'Club captain', 'The third-years at the clubs'); add('School', 'mgr', short('mgr'), 'Manages the club'); add('School', 'coach', 'The coach', 'Trains the club'); add('School', 'mgr', 'Club manager', 'The managers at the sports clubs'); add('School', 'coach', 'Coach', 'Runs a sports club');
-  if (s.story.flags.year?.did?.kohai) add('School', 'kohai', short('kohai'), 'Your kohai, a year below you'); if (s.story.flags.year?.did?.newkid) add('School', 'newkid', short('newkid'), 'The new exchange student');
+  if (s.story.flags.year?.did?.kohai) add('School', 'kohai', short('kohai'), 'Your kohai, a year below you'); if (s.story.flags.year?.did?.newkid) add('School', 'newkid', short('newkid'), 'The new exchange student'); if (s.story.flags.year?.did?.rival) add('School', 'rival', short('rival'), 'From the school you met at the cup');
   for (const [id, p] of Object.entries(s.story.flags.pals || {})) if (p.n > 0 && VOICES[id] && id !== 'oldman' && id !== 'waiter') add('Friends', id, short(id), 'In the same year as you');
   for (const id of TOWN) add('Around town', id, short(id), ''); return out;
 }
@@ -37,7 +38,7 @@ export function drawVoices(s = M.S, every = false) {
   if (every) s.kept = {};
   const used = {}, count = (slot, n) => { const id = VOICES[slot][n]; used[id] = (used[id] || 0) + 1; }, first = [...new Set([...people().map(p => p.slot), ...Object.keys(VOICES)])].filter(k => VOICES[k] && !MINE.includes(k));
   for (const slot of first) if (s.kept[slot]) count(slot, voiceOf(slot));
-  for (const slot of first) { if (s.kept[slot]) continue; const list = voicesFor(slot), least = Math.min(...list.map(n => used[VOICES[slot][n]] || 0)), n = M.pick(list.filter(n => (used[VOICES[slot][n]] || 0) === least)); s.voices[slot] = n; count(slot, n); }
+  for (const slot of first) { if (s.kept[slot]) continue; const all = voicesFor(slot), fit = all.filter(n => (VOICE_STEPS[slot]?.[n] ?? 99) >= s.jp.listen), list = fit.length ? fit : all, least = Math.min(...list.map(n => used[VOICES[slot][n]] || 0)), n = M.pick(list.filter(n => (used[VOICES[slot][n]] || 0) === least)); s.voices[slot] = n; count(slot, n); }
   s.cast = true;
 }
 /** Once for each new character. A story that's already going keeps the voices it has. */

@@ -22,6 +22,7 @@ function cut(buf, start, length) {
 }
 /** Resolves true when the sound has finished, false if it could not play. */
 async function sound(group, start, length, rate) {
+  if (typeof start === 'string') { const [update, at] = start.split(':'); group += '-' + update; start = +at; }   // added later, in a file of its own: tools/voice_files.py
   try {
     const buf = await load(group); el.pause(); URL.revokeObjectURL(url); url = URL.createObjectURL(new Blob(cut(buf, start, length), { type: VOICE_KIND === 'mp3' ? 'audio/mpeg' : `audio/${VOICE_KIND}` }));
     el.src = url; el.preservesPitch = true; el.defaultPlaybackRate = el.playbackRate = rate;

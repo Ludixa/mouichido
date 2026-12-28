@@ -9,6 +9,7 @@ const wear = (top, main, shirt, bottom, bottomColor, o = {}) => ({ top, main, sh
 const LOOK = {
   a: { f: L('girl', 'long_straight', 'chestnut'), m: L('boy', 'swoop_side', 'chestnut') }, b: { f: L('girl', 'bob', 'black'), m: L('boy', 'halfmessy', 'black') },
   newkid: { f: L('girl', 'ponytail2', 'sandy'), m: L('boy', 'natural', 'sandy') },
+  rival: { f: [L('girl', 'high_ponytail', 'black'), wear('cardigan', '#4b3f7d', '#f4f2ea', 'trousers', '#4b3f7d', { shoes: 'trainers', shoesColor: '#f4f2ea' })], m: [L('boy', 'buzzcut', 'black'), wear('cardigan', '#4b3f7d', '#f4f2ea', 'trousers', '#4b3f7d', { shoes: 'trainers', shoesColor: '#f4f2ea' })] },
   host: { mum: [L('girl', 'long_center_part', 'black'), wear('cardigan', '#ee9ab2', '#f4f2ea', 'skirt_long', '#8d929c')], dad: [L('boy', 'natural', 'dark_brown'), wear('sweater', '#2f5a49', '#f4f2ea', 'trousers', '#4a4d57')], grand: [L('girl', 'bangs_bun', '#b9b4c4'), wear('cardigan', '#a48fd0', '#f4f2ea', 'skirt_long', '#6b4632')] },
   teacher: { m: [L('boy', 'buzzcut', 'dark_gray'), wear('blazer', '#4a4d57', '#f4f2ea', 'trousers', '#4a4d57', { neck: 'necktie' })], f: [L('girl', 'bob_side_part', 'black', { glasses: 'halfmoon' }), wear('blazer', '#7a2638', '#f4f2ea', 'skirt_knee', '#4a4d57')] },
   older: { f: [L('girl', 'long_center_part', 'dark_brown'), wear('sweater', '#c7343f', '#f4f2ea', 'trousers', '#3558b0')], m: [L('boy', 'parted3', 'black'), wear('cardigan', '#2b3560', '#f4f2ea', 'trousers', '#b98d5a')] }, young: { f: [L('girl', 'bob', 'black', { band: true, bandColor: '#ee9ab2' }), wear('sweater', '#ee9ab2', '#f4f2ea', 'skirt_knee', '#c7343f')], m: [L('boy', 'plain', 'black'), wear('tee', '#d9a632', '#d9a632', 'shorts', '#3558b0')] }, 
@@ -50,9 +51,12 @@ function yukata(who, dress) {
   const n = who === 'me' ? M.S.story.flags.year?.did?.yukata ?? (sex(who) === 'f' ? 0 : 3) : FAVOURITE[sex(who) === 'f' ? 'f' : 'm'][who === 'a' ? 0 : who === 'b' ? 1 : seed(who) % 4], [, main, pattern, patternColor, obi] = YUKATA[n] || YUKATA[0];
   return wear('yukata', main, '#f4f2ea', 'skirt_long', main, { pattern, patternColor, obi, socks: 'none', shoesColor: '#8a5a3c' });
 }
+/** What the school lends everybody for skiing: a warm jacket, trousers and a scarf. */
+const SUITS = ['#c7343f', '#3f8fd2', '#d9a632', '#4f9f7f', '#8a5f9a', '#ee7f4a'], snowsuit = who => { const n = { me: 0, a: 1, b: 2 }[who] ?? seed(who) % 6; return wear('cardigan', SUITS[n], '#f4f2ea', 'trousers', '#23264a', { neck: 'scarf', neckColor: SUITS[(n + 3) % 6], shoes: 'trainers', shoesColor: '#4a4d57' }); };
 /** where: 'out' in shoes, 'school' in indoor shoes, 'home' in socks. dress: uniform, home, sleep, out, or club for the club's kit. */
 export function person(who, where = 'out', dress = 'uniform') {
   if (dress === 'yukata' || dress === 'haneto') return { look: person(who, 'out', CREW.includes(who) ? 'uniform' : 'out').look, uniform: yukata(who, dress) };
+  if (dress === 'snow' && !['ski', 'guide'].includes(who)) return { look: person(who, 'out', 'out').look, uniform: snowsuit(who) };
   const s = M.S, feet = u => where === 'home' ? M.inSocks(u) : where === 'school' ? M.indoors(u) : u, g = sex(who) === 'f' ? 'girl' : 'boy';
   if (CREW.includes(who)) return member(who, feet, dress);
   if (who === 'me') return { look: s.look, uniform: feet(dress === 'club' ? isManager(s) ? tracksuit() : kitOf(s.uniform) : dress === 'uniform' ? s.uniform : s.clothes[dress]) };
